@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# 🇹🇷 TÜBİTAK Proje Kaynakları Arşivi
 
 Bu repo, **TÜBİTAK destekli proje türleri** (4001, 4004, 2209, 3501, 1001, vb.) hakkında bilgi, örnek proje dökümanları, başvuru rehberleri ve eğitim materyallerini bir araya getirmek için oluşturulmuştur.  
